@@ -1,0 +1,8 @@
+.home-language-switch{position:absolute;right:16px;top:16px;z-index:70;display:flex;align-items:center;gap:0;padding:4px;border:1px solid #c5cdbf;border-radius:999px;background:#f4f6edeb;box-shadow:0 2px 8px #33452f0a;font:600 12px/1.2 Arial,Helvetica,sans-serif;backdrop-filter:blur(8px)}
+.home-language-switch[hidden]{display:none!important}
+.home-language-switch>a,.home-language-switch>span{display:flex;align-items:center;justify-content:center;min-width:40px;min-height:28px;padding:0 8px;border-radius:999px;text-decoration:none;box-sizing:border-box}
+.home-language-switch>a{color:#737e6e;transition:background-color .2s,color .2s}
+.home-language-switch>a:hover{background:#e6eadb;color:#2d3c30}
+.home-language-switch>[aria-current]{color:#2d3c30;background:#dde6ce}
+.home-language-switch>a:focus-visible{outline:2px solid #8e72ca;outline-offset:2px}
+@media(max-width:400px){.home-language-switch{top:12px;right:12px}}
